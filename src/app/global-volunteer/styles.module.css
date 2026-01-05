@@ -1,0 +1,553 @@
+/* styles.module.css - VOLUNTEER */
+
+/* === GENEL SECTION STİLLERİ === */
+.gvSection {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.gvBackground {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* === BİRİNCİ BÖLÜM === */
+.gvHeroContainer {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.gvLogo {
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+}
+
+/* === DALGA EFEKTİ === */
+.gvWaveFade {
+  position: absolute;
+  bottom: -100px;
+  left: 0;
+  width: 100%;
+  height: 180px;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.gvWaveFade img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* === İKİNCİ BÖLÜM - SPLIT LAYOUT === */
+.gvContentSplit {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 40px;
+  gap: 60px;
+  margin: 0 auto;
+  flex: 1;
+}
+
+.gvTextSide {
+  flex: 1;
+  max-width: 550px;
+  color: #000;
+  text-align: left;
+}
+
+.gvTitleImage {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  margin-bottom: 24px;
+  display: block;
+}
+
+.gvDescription {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #2b2b2b;
+  margin: 0;
+}
+
+.gvImageSide {
+  flex: 1;
+  max-width: 500px;
+  text-align: right;
+}
+
+.gvEpImage {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  border: 4px solid #000;
+  box-shadow: 8px 8px 20px rgba(0, 0, 0, 0.3);
+  transform: rotate(2deg);
+}
+
+/* === ÜÇÜNCÜ BÖLÜM - FIND YOUR OPPORTUNITY === */
+.gvOpportunitySection {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 1200px;
+  padding: 40px 20px;
+  gap: 30px;
+}
+
+.gvOpportunityTitleImg {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.gvFiltersContainer {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 1000px;
+}
+
+.gvFilterButton {
+  background: white;
+  border: 2px solid #e63946;
+  border-radius: 30px;
+  padding: 10px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #e63946;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  min-width: 160px;
+  justify-content: center;
+}
+
+.gvFilterButton:hover {
+  background: #e63946;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.gvFilterButton::after {
+  content: '▼';
+  font-size: 12px;
+  margin-left: 5px;
+}
+
+.gvSearchBtn {
+  background: #e63946;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 120px;
+}
+
+.gvSearchBtn:hover {
+  background: #d62839;
+  transform: translateY(-2px);
+}
+
+.gvProjectsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.gvProjectCard {
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.gvProjectCard:hover {
+  transform: translateY(-6px);
+}
+
+.gvProjectImage {
+  width: 100%;
+  height: 140px;
+  background: #000;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-style: italic;
+}
+
+.gvProjectInfo {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.gvProjectTitle {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+}
+
+.gvProjectMetaRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #666;
+}
+
+.gvProjectMetaLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.gvProjectMetaRight {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: right;
+}
+
+.gvProjectFee {
+  color: #e63946;
+  font-weight: 600;
+}
+
+.gvSlotsContainer {
+  display: flex;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.gvSlotBar {
+  width: 24px;
+  height: 6px;
+  background: #e63946;
+  border-radius: 3px;
+}
+
+.gvViewDetails {
+  background: #e63946;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  align-self: center;
+  margin-top: 12px;
+  transition: background 0.2s ease;
+}
+
+.gvViewDetails:hover {
+  background: #d62839;
+}
+
+.gvPagination {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.gvPageBtn {
+  background: white;
+  border: 2px solid #e63946;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.gvPageBtn:hover {
+  background: #e63946;
+  color: white;
+}
+
+.gvPageBtn img {
+  width: 24px;
+  height: 24px;
+  filter: brightness(0) saturate(100%) invert(34%) sepia(91%) saturate(3000%)
+    hue-rotate(350deg) brightness(95%) contrast(101%);
+}
+
+.gvPageBtn:hover img {
+  filter: brightness(0) invert(1);
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 992px) {
+  .gvContentSplit {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+    gap: 40px;
+  }
+  .gvTextSide,
+  .gvImageSide {
+    max-width: 100%;
+    text-align: center;
+  }
+  .gvTitleImage {
+    max-width: 380px;
+    margin: 0 auto 20px;
+  }
+  .gvEpImage {
+    transform: none;
+    max-width: 400px;
+  }
+  .gvProjectsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .gvOpportunityTitleImg {
+    max-width: 400px;
+  }
+  .gvFiltersContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+  .gvFilterButton,
+  .gvSearchBtn {
+    width: 280px;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .gvOpportunityTitleImg {
+    max-width: 300px;
+  }
+  .gvTitleImage {
+    max-width: 300px;
+  }
+  .gvDescription {
+    font-size: 14px;
+  }
+  .gvEpImage {
+    max-width: 300px;
+  }
+  .gvFilterButton,
+  .gvSearchBtn {
+    width: 100%;
+    max-width: 280px;
+  }
+  .gvProjectInfo {
+    padding: 16px;
+  }
+}
+
+/* --- CAROUSEL DOT STYLES --- */
+.gvCarouselDot {
+  background-color: white;
+  border: 2px solid #f6851f;
+  color: #f6851f;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.gvCarouselDot.active {
+  background-color: #f6851f;
+  color: white;
+  border-color: #f6851f;
+}
+
+/* SLOT BAR STYLES */
+.gvSlotEmpty {
+  background: #ccc;
+}
+
+.gvSlotFilled {
+  background: #f6851f;
+}
+
+/* Error style */
+.error {
+  color: #e63946;
+  font-weight: bold;
+}
+
+/* === YENİ ANİMASYONLAR === */
+/* Hero slogan */
+.heroSlogan {
+  font-size: 24px;
+  font-weight: 600;
+  color: white;
+  text-align: center;
+  margin-top: 20px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+  position: relative;
+  display: inline-block;
+  padding: 10px 20px;
+  background: linear-gradient(
+    90deg,
+    rgba(230, 57, 70, 0.2),
+    rgba(214, 40, 57, 0.2)
+  );
+  border-radius: 20px;
+  backdrop-filter: blur(5px);
+}
+
+/* Pulsing effect for volunteer cards */
+@keyframes volunteerPulse {
+  0% {
+    box-shadow: 0 8px 25px rgba(230, 57, 70, 0.15);
+  }
+  50% {
+    box-shadow: 0 8px 35px rgba(230, 57, 70, 0.25);
+  }
+  100% {
+    box-shadow: 0 8px 25px rgba(230, 57, 70, 0.15);
+  }
+}
+
+.gvProjectCard {
+  animation: volunteerPulse 3s infinite ease-in-out;
+}
+
+/* Floating animation for hero section */
+@keyframes volunteerFloat {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.gvHeroContainer {
+  animation: volunteerFloat 6s ease-in-out infinite;
+}
+
+/* Button animation */
+.gvFilterButton,
+.gvSearchBtn,
+.gvViewDetails,
+.gvPageBtn {
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.gvFilterButton:active,
+.gvSearchBtn:active,
+.gvViewDetails:active,
+.gvPageBtn:active {
+  transform: scale(0.95);
+}
+
+/* Scroll progress indicator */
+.scrollProgress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  z-index: 1000;
+  transition: width 0.1s;
+}
+
+/* Volunteer için kırmızı */
+.volunteer .scrollProgress {
+  background: linear-gradient(90deg, #e63946, #d62839);
+}
+
+/* Loading animation */
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.loadingSpinner {
+  border: 4px solid rgba(0, 0, 0, 0.1);
+  border-radius: 50%;
+  border-top: 4px solid currentColor;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 20px auto;
+}
+
+/* Fade in animation for sections */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.gvSection {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
